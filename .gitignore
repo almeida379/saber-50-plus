@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+backend/target/
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Cópia local da demonstração estática (somente front-end, sem API)
+share-demo/
