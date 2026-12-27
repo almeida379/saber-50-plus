@@ -4,6 +4,8 @@ Plataforma web acadêmica da Silver Economy — UNINASSAU Aracaju. O front-end u
 
 ![Tela inicial do Saber 50+, em modo demonstração](docs/explorar.png)
 
+Desenvolvido por **Felipe Almeida** ([@almeida379](https://github.com/almeida379)).
+
 ## Stack
 
 - React 19, Vite 8 e React Router 7.
