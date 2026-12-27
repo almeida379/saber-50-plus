@@ -2,6 +2,8 @@
 
 Plataforma web acadêmica da Silver Economy — UNINASSAU Aracaju. O front-end usa React; a API segue MVC com Java, Spring Boot e Hibernate; PostgreSQL é o banco relacional. A modelagem separa usuários, municípios, habilidades, publicações, cursos, aulas e interações.
 
+![Tela inicial do Saber 50+, em modo demonstração](docs/explorar.png)
+
 ## Stack
 
 - React 19, Vite 8 e React Router 7.
